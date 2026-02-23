@@ -1,0 +1,61 @@
+COMPANY REMOTE WORK POLICY
+Effective Date: January 1, 2024
+Last Updated: January 1, 2024
+
+1. ELIGIBILITY
+
+All full-time employees who have completed their 90-day probationary period are eligible to apply for remote work arrangements. Approval is based on the nature of the role, the employee's performance history, and the needs of the team. Managers have final approval authority for remote work requests.
+
+Contract employees and interns are not eligible for remote work unless specifically approved by the department VP. Part-time employees may request remote work on a case-by-case basis with their manager's approval.
+
+2. REMOTE WORK OPTIONS
+
+The company offers three remote work arrangements. Hybrid remote allows employees to work from home 2-3 days per week with mandatory office days on Tuesday and Thursday. Fully remote allows employees to work entirely from home and is available for select roles that do not require physical presence. Temporary remote allows short-term remote work for up to 4 weeks for personal circumstances with manager approval.
+
+Employees must specify their preferred remote work schedule and have it approved by their manager. Schedule changes require 2 weeks notice. Remote work arrangements are reviewed quarterly and may be adjusted based on business needs.
+
+3. WORKSPACE REQUIREMENTS
+
+Remote employees must maintain a dedicated workspace that is free from distractions and suitable for professional work. The workspace must have reliable internet with a minimum speed of 50 Mbps download and 10 Mbps upload. Employees are responsible for their own internet service costs.
+
+The company provides a one-time home office setup stipend of $500 for newly approved remote workers. This covers essential items such as a desk, chair, or lighting. Additional equipment needs should be submitted through the standard expense reimbursement process.
+
+Employees must ensure their remote workspace complies with basic health and safety standards. This includes adequate lighting, proper desk and chair ergonomics, and safe electrical connections. The company may request a self-assessment checklist to be completed annually.
+
+4. EQUIPMENT AND TECHNOLOGY
+
+The company provides all remote employees with a company laptop, external monitor, keyboard, and mouse. These items remain company property and must be returned upon termination of employment or the remote work arrangement.
+
+Remote employees must use the company VPN when accessing internal systems. Two-factor authentication is mandatory for all remote access to company resources. Employees must keep their devices updated with the latest security patches within 48 hours of release.
+
+Printing at home is generally discouraged. If printing is necessary for your role, a printer allowance of up to $200 is available. Ink and paper costs are reimbursable through the expense system. Employees must shred any printed confidential documents.
+
+5. WORKING HOURS AND AVAILABILITY
+
+Remote employees must be available during core business hours from 10:00 AM to 4:00 PM in their local time zone. Outside of core hours, employees have flexibility in how they structure their remaining work hours to complete their 8-hour workday.
+
+Response time expectations remain the same as in-office employees. Emails should be responded to within 4 hours during working hours. Instant messages should be acknowledged within 30 minutes during core hours. Employees must keep their calendar up to date with their availability.
+
+Remote employees must attend all scheduled video meetings with their camera on unless bandwidth issues prevent it. If an employee experiences consistent connectivity problems, they may be required to work from the office or a co-working space at company expense.
+
+6. COMMUNICATION AND COLLABORATION
+
+Remote employees must use the company-approved communication tools including Slack for instant messaging, Zoom for video calls, and Notion for documentation. All work-related communication should occur on company platforms, not personal messaging apps.
+
+Remote employees are expected to participate in daily standup meetings and weekly team meetings via video call. Monthly in-person team meetings may be required, and travel expenses for these meetings are covered by the company.
+
+Managers of remote teams must hold weekly one-on-one video calls with each direct report to maintain connection and address any concerns. Remote employees who feel isolated may request access to a co-working space membership up to $300 per month.
+
+7. DATA SECURITY AND CONFIDENTIALITY
+
+Remote employees must follow all company data security policies. Confidential work must not be performed in public spaces such as cafes, airports, or libraries where screens may be visible to others. Use of privacy screen filters is mandatory when working outside the home.
+
+Company data must not be stored on personal devices or cloud storage services. All work must be saved to company-approved cloud platforms. Employees must immediately report any suspected data breaches or lost devices to the IT security team.
+
+Remote employees working with sensitive customer data must ensure their home network is secured with WPA3 encryption and a strong unique password. Public WiFi networks must never be used for accessing company systems, even with the VPN enabled.
+
+8. PERFORMANCE AND ACCOUNTABILITY
+
+Remote employees are evaluated on the same performance standards as in-office employees. Managers should focus on output and results rather than hours logged. Performance reviews occur quarterly and include specific evaluation of remote work effectiveness.
+
+If a remote employee's performance declines significantly, the remote work arrangement may be revoked with 2 weeks notice. The employee will be required to return to the office full-time. A performance improvement plan will be created in collaboration with HR.
